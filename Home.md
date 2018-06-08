@@ -36,7 +36,7 @@
 
  It is a ****Unidirectional state management paradigm****. It is surprisingly simple, and therefore even more surprisingly powerful.
 
-![Alt Text](https://cdn-images-1.medium.com/max/1600/1*XEVxovodur9doQW-GJ6MLA.gif)
+![Alt Text](https://raw.githubusercontent.com/pluralsight/guides/master/images/f685aa1c-99d2-44aa-b705-99267c16bd4b.com-optimize)
 
 ## **State** ##
 

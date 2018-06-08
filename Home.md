@@ -13,6 +13,25 @@
 		 		
 * However this often ends up in spaghetti code
 
+# Benefits Of Redux #
+
+**Predictability of outcome **: There is always one source of truth, the store, with no confusion about how to sync the current state with actions and other parts of the application.
+
+**Maintainability**: Having a predictable outcome and strict structure makes the code easier to maintain.
+
+**Organization**: Redux is stricter about how code should be organized, which makes code more consistent and easier for a team to work with.
+
+**Ease of testing **:The first rule of writing testable code is to write small functions that do only one thing and that are independent. Redux’s code is mostly functions that are just that: small, pure and isolated.
+
+# Summary #
+
+* You get a clearer, declarative code blocks with this structure. Your actions describe every single way the state of the application can be changed. If you follow the pattern well, there is no function that performs any side effect, there’s no other place where someone could inject a piece of code that is hard to track down — there’s just these list of actions. It doesn’t matter how many there are and they clearly describe which mutations can happen.
+
+* If you want to see how these actions are responded to, you go into exactly one place and that are the reducers. That way you end up with predictable and explicit state. If I were to ask you what is the state of your app at this moment in time, you would have no idea. With this architecture, you actually have one data structure that you can print out to the console and you can see exactly what the current application state is.
+
+* Furthermore, with explicit application state and actions that describe the changes, our program now has a shape. Now, if I bring on a new developer on my team and they want to see what are the existing features, they take a look at the application state, the reducers, and the actions, and they don’t have to dive into hundreds of view controllers to see what is going on.
+
+
 # What is Redux? #
 
  It is a ****Unidirectional state management paradigm****. It is surprisingly simple, and therefore even more surprisingly powerful.

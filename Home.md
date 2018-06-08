@@ -36,6 +36,8 @@
 
  It is a ****Unidirectional state management paradigm****. It is surprisingly simple, and therefore even more surprisingly powerful.
 
+![Alt Text](https://cdn-images-1.medium.com/max/1600/1*XEVxovodur9doQW-GJ6MLA.gif)
+
 ## **State** ##
 
 * State does not exist anywhere but one single store. 
@@ -82,5 +84,5 @@ Store — contains the state, receives actions, uses the Reducer to replac
 
 * They are dispatched and can run asynchronous code that eventually may dispatch an action.
 
-![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
 

@@ -82,3 +82,5 @@ Store — contains the state, receives actions, uses the Reducer to replac
 
 * They are dispatched and can run asynchronous code that eventually may dispatch an action.
 
+![Alt Text](https://media.giphy.com/media/vFKqnCdLPNOKc/giphy.gif)
+
